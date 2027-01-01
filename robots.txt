@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://felipebossolani.github.io/bleedos/sitemap.xml
