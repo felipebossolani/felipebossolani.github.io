@@ -1,0 +1,7 @@
+# felipebossolani.github.io
+
+> Projects by Felipe Bossolani. The personal website is https://bossolani.com/
+
+## Projects
+
+- [BleeDOS](https://felipebossolani.github.io/bleedos/llms.txt): a 1985 PC in the browser that runs the original MS-DOS 2.0, with more than 150 open source DOS games and programs, each with its own page
